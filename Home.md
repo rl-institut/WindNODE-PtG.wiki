@@ -1,8 +1,8 @@
 ---Documentation for "windnode_dp_ptg_prignitz"---
 
-1) Restrictive area (here: environment.windnode_ptg_prignitz)
+# 1) Restrictive area (here: environment.windnode_ptg_prignitz)
 
-Format:
+## Format:
 - GIS-shapefile
 
 Needed information:
