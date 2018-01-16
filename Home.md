@@ -20,11 +20,10 @@ Needed components:
 - areas with unsuitable slopes (here: irrelevant)
 
 Proceeding:
---> create table for insertion of restrictive and selective area
---> insert data on restrictive area into table on restrictive and selective area
---> buffer (here: 1 m for Polygons, 50 m for Points and Lines)
---> combine
---> optional:
+*  create table for insertion of restrictive and selective area
+*  insert data on restrictive area into table on restrictive and selective area
+*  buffer (here: 1 m for Polygons, 50 m for Points and Lines)
+*  combine
 
 
 2) Selective area
