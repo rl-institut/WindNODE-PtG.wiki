@@ -73,4 +73,4 @@ Proceeding:
 6. optional: calculate shortest distance CO2-source to gas grid
 
 
-###  4) Scaling (not in script)Welcome to the WindNODE-PtG wiki!
+###  4) Scaling (not in script)
