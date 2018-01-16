@@ -45,7 +45,7 @@ Proceeding:
 3. optional: calculate PV and wind capacity
 
 
-###  CO2-sources (here: environment.windnode_ptg_co2_prignitz)
+###  3) CO2-sources (here: environment.windnode_ptg_co2_prignitz)
 
 Format:
 - GIS-shapefile
@@ -64,13 +64,13 @@ Proceeding:
 1. create table for insertion of CO2-sources
 2. insert data on CO2-sources into table on CO2-sources
 3. check if CO2-sources are suitable:
-	Step 1: Check if CO2 source is in restrictive area
-	Step 2: Check if CO2 source is within 5 km radius of gasgrid
-	Step 3: Check if CO2 source is within 1 km radius of pv or wind power plants
+* Step 1: Check if CO2 source is in restrictive area
+* Step 2: Check if CO2 source is within 5 km radius of gasgrid
+* Step 3: Check if CO2 source is within 1 km radius of pv or wind power plants
 4. calculate CO2-potential (if necessary)
 5. calculate electrical capacity for electrical PtG capacity
 	(choose adequate value for full load hours, here: 2500, 4000 and 5500)
 6. optional: calculate shortest distance CO2-source to gas grid
 
 
-###  Scaling (not in script)Welcome to the WindNODE-PtG wiki!
+###  4) Scaling (not in script)Welcome to the WindNODE-PtG wiki!
