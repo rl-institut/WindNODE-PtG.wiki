@@ -74,3 +74,5 @@ Proceeding:
 
 
 ###  4) Scaling (not in script)
+
+![(https://user-images.githubusercontent.com/34476533/35046276-c6478168-fb96-11e7-830e-6338220966ea.png)]
